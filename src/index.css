@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+/* Required for SettingsPanel (Exercise 3) and any `dark:` utilities driven by `class="dark"` on <html>.
+   Standalone exercise-3 defined this in its index.css; the combined app must include it too. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply m-0 min-h-svh;
+  }
+}
